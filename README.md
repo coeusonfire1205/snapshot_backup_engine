@@ -31,43 +31,7 @@ When a file with identical content is encountered again, the existing object can
 
 ## Architecture
 
-```text
-                 SOURCE DIRECTORY
-                        |
-                        v
-                SNAPSHOT MANAGER
-                        |
-                        v
-                  FILE SCANNER
-                        |
-                        v
-                 SHA-256 HASHER
-                        |
-                        v
-                 OBJECT STORE
-                        |
-              +---------+---------+
-              |                   |
-         Object Exists        New Object
-              |                   |
-         Reuse Object         Store Object
-              |                   |
-              +---------+---------+
-                        |
-                        v
-                MANIFEST MANAGER
-                        |
-                        v
-                SNAPSHOT MANIFEST
-                        |
-             +----------+----------+
-             |          |          |
-           RESTORE     LIST      DELETE
-             |                     |
-             v                     v
-        FILE RECOVERY        RETENTION /
-                           GARBAGE COLLECTION
-```
+<img width="845" height="576" alt="image" src="https://github.com/user-attachments/assets/f79b8ea7-fc7d-4b83-8803-0c5bffdb622f" />
 
 ---
 
